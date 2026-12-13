@@ -1,0 +1,53 @@
+{
+  "architecture": "MobileNetV2 Transfer Learning + PlantVillage 38-Class + CLIP ViT-B/32",
+  "local_backbone": "MobileNetV2 (ImageNet Transfer Learning)",
+  "dataset_total_images": 1946,
+  "train_images": 1556,
+  "val_images": 390,
+  "split": "80-20 stratified",
+  "img_size": 128,
+  "classes": [
+    "Blight",
+    "Brown Spot",
+    "Healthy",
+    "Pest Damage",
+    "Tungro"
+  ],
+  "val_accuracy": 0.9026,
+  "mean_precision": 0.9099,
+  "mean_recall": 0.9105,
+  "mean_f1": 0.9081,
+  "per_class": {
+    "Blight": {
+      "precision": 0.931,
+      "recall": 0.802,
+      "f1": 0.8617,
+      "support": 101
+    },
+    "Brown Spot": {
+      "precision": 0.8291,
+      "recall": 0.9327,
+      "f1": 0.8778,
+      "support": 104
+    },
+    "Healthy": {
+      "precision": 0.9138,
+      "recall": 1.0,
+      "f1": 0.955,
+      "support": 53
+    },
+    "Pest Damage": {
+      "precision": 0.9865,
+      "recall": 0.9605,
+      "f1": 0.9733,
+      "support": 76
+    },
+    "Tungro": {
+      "precision": 0.8889,
+      "recall": 0.8571,
+      "f1": 0.8727,
+      "support": 56
+    }
+  },
+  "training_seconds": 259.9
+}
